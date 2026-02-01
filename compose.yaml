@@ -1,0 +1,15 @@
+services:
+  cassandra:
+    image: cassandra:latest
+    container_name: mpesa-cassandra
+    ports:
+      - "9042:9042"
+    environment:
+      - CASSANDRA_CLUSTER_NAME=MpesaFraudCluster
+      - CASSANDRA_RPC_ADDRESS=0.0.0.0
+    # Increasing healthcheck timeout to prevent early exit
+    healthcheck:
+      test: ["CMD-SHELL", "nodetool status"]
+      interval: 30s
+      timeout: 20s
+      retries: 10
