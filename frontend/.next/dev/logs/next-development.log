@@ -1,0 +1,20 @@
+[00:00:40.463] Server  LOG     ✓ Ready in 35s
+[00:03:46.020] Server  LOG     ○ Compiling / ...
+[00:05:05.845] Server  LOG     ✓ Finished writing to filesystem cache in 23.1s
+[00:05:23.965] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:05:41.147] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:43.378] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:05:43.378] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:05:47.405] Server  LOG     ✓ Finished writing to filesystem cache in 24.9s
+[00:06:01.076] Server  LOG     ✓ Finished writing to filesystem cache in 11.7s
+[00:08:19.625] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+[00:08:19.625] Browser WARN    Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
